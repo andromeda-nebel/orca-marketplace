@@ -20,12 +20,12 @@
     {
       "name": "lighthouse-skills",
       "description": "APM project for lighthouse-skills",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "source": {
         "source": "github",
         "repo": "EAlf91/lighthouse-skills",
-        "ref": "1.0.10",
-        "sha": "014ed25d45ca97a7f0fa4399ab0caab74dfdb0ef",
+        "ref": "1.0.11",
+        "sha": "7ae14b3f3b9685aef685c352b214ca1628810b17",
         "tag_pattern": "{version}"
       }
     }
